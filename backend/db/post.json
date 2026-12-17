@@ -1,0 +1,48 @@
+[
+  {
+    "id": "9c134a28-d501-4fb5-930a-259a230a5202",
+    "title": "bike ride",
+    "location": "Bengaluru, India",
+    "image": "https://uditvani.in/wp-content/uploads/2024/11/Road-Meltors2-scaled.jpeg",
+    "caption": [
+      "#bullet",
+      "#mountain",
+      "#friends",
+      "#Exploring"
+    ],
+    "userID": "a710c4d4-3c37-4f3f-9133-31d97e3a69e2",
+    "username": "sabyasachi",
+    "user_profile": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+  },
+  {
+    "id": "f6545821-d75f-4cd5-8bfc-733544be334d",
+    "title": "My First Post",
+    "location": "Bengaluru",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "caption": [
+      "#travel",
+      "#long",
+      "journey",
+      "#ride"
+    ],
+    "userID": "a710c4d4-3c37-4f3f-9133-31d97e3a69e2",
+    "username": "sabyasachi",
+    "user_profile": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+  },
+  {
+    "id": "56b213fa-fe13-4d07-bd84-0ea108a8446a",
+    "title": "My second Post",
+    "location": "nepal",
+    "image": "https://media.istockphoto.com/id/1291366083/photo/buddhist-monastery-in-himalayas-mountain-tengboche-nepal.jpg?s=612x612&w=0&k=20&c=yDz4qJnnkFc2no-kiTZOMWdBy5q7C1pq493oJFNtrl4=",
+    "caption": [
+      "#divine",
+      "place",
+      "#nature",
+      "#holiday",
+      "vibes"
+    ],
+    "userID": "a710c4d4-3c37-4f3f-9133-31d97e3a69e2",
+    "username": "sabyasachi",
+    "user_profile": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+  }
+]

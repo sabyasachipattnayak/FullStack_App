@@ -1,0 +1,12 @@
+
+[
+  {
+    "id": "sample-user-001",
+    "username": "demo_user",
+    "age": "23",
+    "email": "demo@example.com",
+    "password": "replace-with-a-bcrypt-hash",
+    "gender": "male",
+    "profile_url": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png"
+  }
+]
